@@ -1,0 +1,14 @@
+services:
+    ms-payroll:
+      build: ms-payroll
+      container_name: ms-payroll
+    ms-payroll-api:
+      build: ms-api-gateway
+      container_name: ms-api-gateway
+      ports:
+        - "81:80"
+
+
+networks:
+  backend:
+    driver: bridge
