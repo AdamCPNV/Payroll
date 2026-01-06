@@ -1,7 +1,16 @@
 services:
-    ms-payroll:
-      build: ms-payroll
-      container_name: ms-payroll
+    ms-payroll-get:
+      build: ms-payroll-get
+      container_name: ms-payroll-get
+    ms-payroll-post:
+      build: ms-payroll-post
+      container_name: ms-payroll-post
+    ms-payroll-put:
+      build: ms-payroll-put
+      container_name: ms-payroll-put
+    ms-payroll-delete:
+      build: ms-payroll-delete
+      container_name: ms-payroll-delete
     ms-payroll-api:
       build: ms-api-gateway
       container_name: ms-api-gateway
